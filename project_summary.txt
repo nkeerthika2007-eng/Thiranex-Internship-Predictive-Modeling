@@ -1,0 +1,25 @@
+PROJECT SUMMARY
+
+Project: Predictive Modeling Using Machine Learning
+Author: N.Keerthika
+Internship: Thiranex Internship
+
+Objective:
+Predict the wine cultivar class from numeric chemical measurements using supervised machine learning.
+
+Dataset:
+Wine recognition dataset distributed with scikit-learn.
+Observations: 178
+Input features: 13
+Target classes: 3
+
+Models evaluated:
+- Decision Tree: 0.944 test accuracy
+- Random Forest: 1.000 test accuracy
+
+Best-performing model on this test split: Random Forest
+
+Evaluation:
+Accuracy, precision, recall, F1-score, confusion matrix, and one-vs-rest ROC curves.
+
+The dataset is a neutral public benchmark dataset and contains no personal information about the project author.
